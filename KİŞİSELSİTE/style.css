@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0;
+    margin: 0;
+}
+
+.player {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+    width: 300px;
+}
+
+.controls button {
+    font-size: 18px;
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50%;
+    background: #eee;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.controls button:hover {
+    background: #ddd;
+}
+
+#progress {
+    width: 100%;
+    margin: 15px 0;
+}
+
+select {
+    margin-top: 10px;
+    padding: 5px;
+}
